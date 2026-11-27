@@ -1,0 +1,48 @@
+﻿Student ІванКоваленко
+{
+  "firstname": "Іван",
+  "lastname": "Коваленко",
+  "height": "180",
+  "weight": "70",
+  "studentId": "KB123456",
+  "passport": "AA112233"
+};
+Student ОленаМельник
+{
+  "firstname": "Олена",
+  "lastname": "Мельник",
+  "height": "168",
+  "weight": "58",
+  "studentId": "KB654321",
+  "passport": "BB445566"
+};
+Student ТарасБондар
+{
+  "firstname": "Тарас",
+  "lastname": "Бондар",
+  "height": "175",
+  "weight": "72",
+  "studentId": "KB111222",
+  "passport": "CC778899"
+};
+Student МаріяТкаченко
+{
+  "firstname": "Марія",
+  "lastname": "Ткаченко",
+  "height": "165",
+  "weight": "55",
+  "studentId": "KB333444",
+  "passport": "123456789"
+};
+Librarian ГаннаСавченко
+{
+  "firstname": "Ганна",
+  "lastname": "Савченко",
+  "libraryCard": "LIB01"
+};
+SoftwareDeveloper АндрійШевчук
+{
+  "firstname": "Андрій",
+  "lastname": "Шевчук",
+  "employeeId": "DEV07"
+};
